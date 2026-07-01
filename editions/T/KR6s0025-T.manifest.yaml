@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6s0025/T/v1
+canonical_location: https://kanripo.org/bkk/KR6s0025/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 唐梵兩語雙對集
+  identifiers:
+    krp: KR6s0025
+    cbeta: T54n2136
+    cbeta_old_id: T54n2136
+    authorityid: CA0003220
+    json_key: T2136
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2136.xml
+    old_id: T54n2136
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0025_000-T.yaml, hash: 'sha256:8f01648fc5711a1b2694d8d5393ab0362eb7fa1aa75f7a06ac3b83cdc27cd762'}
+  - {seq: 1, filename: KR6s0025_001-T.yaml, hash: 'sha256:b316101b2fd717c2bd7340834d61b15339fb45234c7b589cc5ee0ccefa3ea4f2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0025_000-T.markers.yaml, hash: 'sha256:6292f2ac8b7f7b2cea146a9bc653a631c3db2466e5b660b57d3cf3789a779bfd'}
+  - {seq: 1, role: markers, filename: assets/KR6s0025_001-T.markers.yaml, hash: 'sha256:df0152b66238a5cdcdf32cd6c94959dc9046eaaa7b99d81cfbc85d55d96d6b09'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0025_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4154
+  label: 唐梵兩語雙對集
+  type: juan
+  level: 1
+hash: sha256:6a27733eb7f44d700e6dc245d34e7da1c07749f141cf41a45a7786a4eb0f83d3

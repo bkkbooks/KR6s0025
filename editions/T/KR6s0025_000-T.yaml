@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0025/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 唐梵兩語雙對集
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2136.xml
+    old_id: T54n2136
+hash: sha256:8f01648fc5711a1b2694d8d5393ab0362eb7fa1aa75f7a06ac3b83cdc27cd762
