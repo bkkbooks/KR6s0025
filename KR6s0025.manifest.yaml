@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0025_000.yaml, hash: 'sha256:8f01648fc5711a1b2694d8d5393ab0362eb7fa1aa75f7a06ac3b83cdc27cd762'}
-  - {seq: 1, filename: KR6s0025_001.yaml, hash: 'sha256:a9d697bd6942b3fad61aece888ab03bcf28a6d8d336e070a76c844ce35b2f459'}
+  - {seq: 1, filename: KR6s0025_001.yaml, hash: 'sha256:b316101b2fd717c2bd7340834d61b15339fb45234c7b589cc5ee0ccefa3ea4f2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0025_001.markers.yaml, hash: 'sha256:9f7e0648981d0c74e70d07a3d857e33339d8ce141cef8015b38b7321a9fb6827'}
+  - {seq: 0, role: markers, filename: assets/KR6s0025_000.markers.yaml, hash: 'sha256:d2241f2d8cdbc869fc59e680ab247ac7c478c6b50aab51ce8bb33ca42913dca1'}
+  - {seq: 1, role: markers, filename: assets/KR6s0025_001.markers.yaml, hash: 'sha256:91e8c9fc5b17bb9654f32c0ca0d0c79fd1a63b953b272bd9e9f6ed43da3e716e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 唐梵兩語雙對集
   type: juan
   level: 1
-hash: sha256:38ee606f4796347b224f824b3f6aaa7c41f55137ec0f508e5fcd39984d9c2be6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:aedec73e3466e0208be0b4bb5870463cb9adae52ff41016578424ada8f20fd8b
