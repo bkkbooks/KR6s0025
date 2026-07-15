@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0025/v1
 canonical_location: https://kanripo.org/bkk/KR6s0025/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 唐梵兩語雙對集
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0025_000.yaml, hash: 'sha256:8f01648fc5711a1b2694d8d5393ab0362eb7fa1aa75f7a06ac3b83cdc27cd762'}
-  - {seq: 1, filename: KR6s0025_001.yaml, hash: 'sha256:b316101b2fd717c2bd7340834d61b15339fb45234c7b589cc5ee0ccefa3ea4f2'}
+  - {seq: 1, filename: KR6s0025_001.yaml, hash: 'sha256:484b603a3d83dc3440c48d808090e4621f15fe7034456e8d12740070bb01d7d3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0025_000.markers.yaml, hash: 'sha256:d2241f2d8cdbc869fc59e680ab247ac7c478c6b50aab51ce8bb33ca42913dca1'}
-  - {seq: 1, role: markers, filename: assets/KR6s0025_001.markers.yaml, hash: 'sha256:91e8c9fc5b17bb9654f32c0ca0d0c79fd1a63b953b272bd9e9f6ed43da3e716e'}
+  - {seq: 1, role: markers, filename: assets/KR6s0025_001.markers.yaml, hash: 'sha256:7de005029d0111a1484a24516ab80e63bbc43bad52fe5c5e2f24989ee226eff6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 唐梵兩語雙對集
   type: juan
   level: 1
-hash: sha256:aedec73e3466e0208be0b4bb5870463cb9adae52ff41016578424ada8f20fd8b
+hash: sha256:72b47718eb59e59d3e93b6d4a8c2303a5c282dbf9cc58fd9b401e54cf1173b33
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
